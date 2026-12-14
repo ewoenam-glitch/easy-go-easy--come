@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2040">
+<meta name="description" content="Easy Go Easy Come — shop groceries, Ghanaian food, electronics, home and fashion with delivery across Prampram, Accra and Tema.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f68b1e'/%3E%3Cpath d='M18 24h28l-3 22H21z' fill='%230f2040'/%3E%3Cpath d='M26 24v-4a6 6 0 0 1 12 0v4' stroke='%230f2040' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<title>Easy Go Easy Come — Ghana Marketplace</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>🚚 Free delivery over GH₵500 · Pay with MoMo, card or cash on delivery</span><span class="right"><a href="#/legal">Help &amp; policies</a><a href="#/stores">Stores</a><a href="#/seller">Sell with us</a></span></div></div>
+
+<header class="hdr">
+  <div class="wrap hdr-row">
+    <a class="brand" href="#/" aria-label="Easy Go Easy Come home">
+      <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#f68b1e"/><path d="M16 26h32l-3.5 24h-25z" fill="#0f2040"/><path d="M24 26v-5a8 8 0 0 1 16 0v5" stroke="#0f2040" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="32" cy="38" r="4" fill="#fff"/></svg>
+      <span class="brand-t"><b>Easy Go</b> <em>Easy Come</em><small>Ghana Marketplace</small></span>
+    </a>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Search rice, TVs, jollof, blenders…" list="suggest" autocomplete="off" aria-label="Search products">
+      <datalist id="suggest"></datalist>
+      <button type="submit">Search</button>
+    </form>
+    <nav class="hdr-nav" aria-label="Account">
+      <a href="#/account" id="navAccount">👤<span>Account</span></a>
+      <a href="#/wishlist">♡<span>Wishlist</span></a>
+      <a href="#/cart" class="cart">🛒<span>Cart</span><b id="cartCount" class="badge" hidden>0</b></a>
+    </nav>
+  </div>
+  <div class="wrap catbar" id="catbar"></div>
+</header>
+
+<main class="wrap" id="app" tabindex="-1"><div class="loading">Loading…</div></main>
+
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div><b>Easy Go Easy Come</b><p>Ghana's marketplace for everyday shopping, local food and trusted stores.</p></div>
+    <div><b>Shop</b><a href="#/shop">All products</a><a href="#/stores">Stores</a><a href="#/orders">Track an order</a></div>
+    <div><b>Sell &amp; deliver</b><a href="#/seller">Become a seller</a><a href="#/rider">Rider login</a></div>
+    <div><b>Help</b><a href="#/legal">Terms of Service</a><a href="#/legal?privacy">Privacy Policy</a><a href="#/account">Delete my account</a></div>
+  </div>
+  <div class="wrap small muted ftr-bottom">© <span id="yr"></span> Easy Go Easy Come. Prices in Ghana cedis (GH₵). Some items are sold by partner retailers, shown with an "Affiliate" label.</div>
+</footer>
+
+<nav class="mnav" aria-label="Mobile">
+  <a href="#/">🏠<span>Home</span></a><a href="#/shop">🔍<span>Shop</span></a><a href="#/rides">🚗<span>Rides</span></a><a href="#/cart">🛒<span>Cart</span></a><a href="#/orders">📦<span>Orders</span></a><a href="#/account">👤<span>Account</span></a>
+</nav>
+
+<!-- Direct customer contact: WhatsApp chat and SMS compose links. No API keys required. -->
+<div class="support-actions" aria-label="Contact Easy Go Easy Come">
+  <a class="support-link whatsapp" href="https://wa.me/233572354554?text=Hello%20Easy%20Go%20Easy%20Come%2C%20I%20need%20help." target="_blank" rel="noopener noreferrer" aria-label="Chat with Easy Go Easy Come on WhatsApp">
+    <span aria-hidden="true">◉</span><span>WhatsApp us</span>
+  </a>
+  <a class="support-link sms" href="sms:+233572354554?body=Hello%20Easy%20Go%20Easy%20Come%2C%20I%20need%20help." aria-label="Send an SMS to Easy Go Easy Come">
+    <span aria-hidden="true">✉</span><span>SMS</span>
+  </a>
+</div>
+
+<div id="cookies" class="cookies" hidden>
+  <span>We use essential cookies to keep you signed in and secure. We don't use advertising cookies. <a href="#/legal?privacy">Privacy Policy</a></span>
+  <button id="cookieOk" class="btn sm">OK, got it</button>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>

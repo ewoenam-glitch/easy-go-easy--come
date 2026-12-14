@@ -1,0 +1,20 @@
+{
+  "name": "easy-go-easy-come",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Easy Go Easy Come marketplace demo. Runs on Python 3 standard library + SQLite. No npm packages are needed to run the app. These scripts are shortcuts for VS Code and npm.",
+  "scripts": {
+    "db:init": "python3 server.py --init-only",
+    "db:demo": "python3 server.py --demo --init-only",
+    "start": "python3 server.py --demo",
+    "start:clean": "python3 server.py",
+    "build:offline": "python3 offline/build_offline.py",
+    "test:api": "python3 tests/test_flows.py",
+    "test:browser": "python3 tests/browser_test.py",
+    "test:offline": "python3 tests/offline_test.py",
+    "test:integrations": "python3 tests/test_integrations.py"
+  },
+  "engines": {
+    "python": ">=3.10"
+  }
+}

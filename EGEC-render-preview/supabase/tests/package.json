@@ -1,0 +1,7 @@
+{
+  "name": "egec-supabase-rls-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node rls_test.mjs" },
+  "dependencies": { "@electric-sql/pglite": "0.2.17" }
+}
